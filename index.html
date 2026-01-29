@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>貪食蛇遊戲</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <h1>貪食蛇</h1>
+        <div class="score-board">
+            <span>分數: <span id="score">0</span></span>
+            <span>最高分: <span id="high-score">0</span></span>
+        </div>
+        <canvas id="gameCanvas" width="400" height="400"></canvas>
+        <div class="controls">
+            <button id="startBtn">開始遊戲</button>
+        </div>
+        <div class="instructions">
+            <p>使用方向鍵控制蛇的移動</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
